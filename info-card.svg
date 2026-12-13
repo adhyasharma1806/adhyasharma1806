@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="466" height="330" viewBox="0 0 466 330" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+<style>.l{opacity:0;animation:in .45s ease forwards}@keyframes in{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:translateX(0)}}.k{fill:#39d353;font-size:12px;font-weight:600}.v{fill:#c9d1d9;font-size:12px}.d{fill:#8b949e;font-size:12px}@media (prefers-reduced-motion:reduce){.l{animation:none;opacity:1}}</style>
+<rect width="466" height="330" rx="8" fill="#0d1117"/>
+<rect x="0.5" y="0.5" width="465" height="329" rx="8" fill="none" stroke="#30363d"/>
+<rect x="0" y="0" width="466" height="30" rx="8" fill="#161b22"/>
+<rect x="0" y="22" width="466" height="8" fill="#161b22"/>
+<circle cx="18" cy="15" r="5" fill="#ff5f56"/><circle cx="34" cy="15" r="5" fill="#ffbd2e"/><circle cx="50" cy="15" r="5" fill="#27c93f"/>
+<text x="233" y="19" font-size="11" fill="#8b949e" text-anchor="middle">adhyasharma1806@github: ~</text>
+<text class="l k" x="20" y="52" font-size="13" style="animation-delay:.05s">adhyasharma1806</text>
+<text class="l d" x="158" y="52" style="animation-delay:.05s">i like coding ideas :)</text>
+<line class="l" x1="20" y1="60" x2="446" y2="60" stroke="#30363d" style="animation-delay:.1s"/>
+<text class="l k" x="20" y="68" style="animation-delay:0.21s">Now</text>
+<text class="l v" x="78" y="68.0" style="animation-delay:0.25s">B.Tech CSE, final year (2023-2027)</text>
+<text class="l v" x="78" y="84.5" style="animation-delay:0.28s">Manipal University Jaipur</text>
+<text class="l k" x="20" y="107.0" style="animation-delay:0.30s">Prev</text>
+<text class="l v" x="78" y="107.0" style="animation-delay:0.34s">Software Developer Intern @ Hatch, Gurgaon</text>
+<text class="l v" x="78" y="123.5" style="animation-delay:0.37s">Technical Intern @ Eduxa AI, New Delhi</text>
+<text class="l v" x="78" y="140.0" style="animation-delay:0.40s">Dev Intern @ Software Development Centre, MUJ</text>
+<text class="l k" x="20" y="162.5" style="animation-delay:0.39s">Stack</text>
+<text class="l v" x="78" y="162.5" style="animation-delay:0.43s">TypeScript  Python  C++  SQL</text>
+<text class="l v" x="78" y="179.0" style="animation-delay:0.46s">React/Next.js  Angular  FastAPI</text>
+<text class="l v" x="78" y="195.5" style="animation-delay:0.49s">PostgreSQL  SQL Server  Azure</text>
+<text class="l k" x="20" y="218.0" style="animation-delay:0.48s">Built</text>
+<text class="l v" x="78" y="218.0" style="animation-delay:0.52s">AI governance dashboard (Deloitte capstone win)</text>
+<text class="l v" x="78" y="234.5" style="animation-delay:0.55s">GPU allocation system, inventory + fulfilment app</text>
+<text class="l k" x="20" y="257.0" style="animation-delay:0.57s">Daily</text>
+<text class="l v" x="78" y="257.0" style="animation-delay:0.61s">LeetCode in C++ - see leetcode-solutions</text>
+<text class="l k" x="20" y="279.5" style="animation-delay:0.66s">Links</text>
+<text class="l v" x="78" y="279.5" style="animation-delay:0.70s">github.com/adhyasharma1806</text>
+<text class="l v" x="78" y="296.0" style="animation-delay:0.73s">linkedin.com/in/adhya-sharma-584984284</text>
+</svg>
