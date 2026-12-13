@@ -99,10 +99,12 @@ def render_heatmap(data):
         out.append(f'<rect x="{lx}" y="{fy-9}" width="10" height="10" rx="2" fill="{color}"/>')
         lx += 13
     out.append(f'<text class="t" x="{lx+4}" y="{fy}" font-size="11">More</text>')
-    total = data.get("total_last_year")
-    footer = f'{total:,} contributions in the last year' if total else ""
+    # No absolute total here: GitHub's own calendar on the same page shows the
+    # live count, and this SVG is a daily snapshot taken just before the refresh
+    # commit, so printing a total would always sit one behind it.
+    footer = "refreshed daily by GitHub Actions"
     if data.get("stats"):
-        footer += f'  ·  longest streak {data["stats"].get("longest_streak", 0)} days'
+        footer = f'longest streak {data["stats"].get("longest_streak", 0)} days  ·  ' + footer
     out.append(f'<text class="t" x="{w-8}" y="{fy}" font-size="11" text-anchor="end">{footer}</text>')
     out.append("</svg>")
     (ROOT / "contrib-heatmap.svg").write_text("\n".join(out))
