@@ -1,36 +1,8 @@
 {
  "user": "adhyasharma1806",
- "fetched_at": "2026-12-26T12:56:12+00:00",
- "total_last_year": 249,
+ "fetched_at": "2026-12-27T13:08:05+00:00",
+ "total_last_year": 250,
  "days": [
-  {
-   "date": "2025-12-21",
-   "level": 0
-  },
-  {
-   "date": "2025-12-22",
-   "level": 0
-  },
-  {
-   "date": "2025-12-23",
-   "level": 0
-  },
-  {
-   "date": "2025-12-24",
-   "level": 0
-  },
-  {
-   "date": "2025-12-25",
-   "level": 0
-  },
-  {
-   "date": "2025-12-26",
-   "level": 0
-  },
-  {
-   "date": "2025-12-27",
-   "level": 0
-  },
   {
    "date": "2025-12-28",
    "level": 0
@@ -1485,11 +1457,15 @@
   },
   {
    "date": "2026-12-26",
+   "level": 1
+  },
+  {
+   "date": "2026-12-27",
    "level": 0
   }
  ],
  "stats": {
-  "active_days": 71,
-  "longest_streak": 11
+  "active_days": 72,
+  "longest_streak": 12
  }
 }
