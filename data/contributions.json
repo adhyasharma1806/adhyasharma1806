@@ -1,7 +1,7 @@
 {
  "user": "adhyasharma1806",
- "fetched_at": "2026-12-28T16:29:33+00:00",
- "total_last_year": 254,
+ "fetched_at": "2026-12-29T14:56:57+00:00",
+ "total_last_year": 255,
  "days": [
   {
    "date": "2025-12-28",
@@ -1465,11 +1465,15 @@
   },
   {
    "date": "2026-12-28",
+   "level": 1
+  },
+  {
+   "date": "2026-12-29",
    "level": 0
   }
  ],
  "stats": {
-  "active_days": 73,
-  "longest_streak": 13
+  "active_days": 74,
+  "longest_streak": 14
  }
 }
